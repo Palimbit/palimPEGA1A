@@ -1,0 +1,156 @@
+{
+  "schema": "palimbit-identifier-rename-v1",
+  "date": "2026-11-20",
+  "summary": "Modules and files take the palim_ prefix, rtl/video/ becomes rtl/, and the per-file header becomes GPL-3.0-or-later. No logic change.",
+  "substitutions": [
+    [
+      "pega1a_",
+      "palim_pega1a_"
+    ],
+    [
+      "rtl/video/",
+      "rtl/"
+    ]
+  ],
+  "historical_records_unchanged": [
+    "ORIGIN.json",
+    "HISTORY.json",
+    "evidence/",
+    "verification/pc1640-cga-cursor-20261113.json",
+    "docs/pega1a-*.md"
+  ],
+  "files": [
+    {
+      "before_path": "component.json",
+      "before_sha256": "ef644de5f2f88933c700ffb69e3630ce031a04ad27a4b97a73ef7d16ce6e3b3e",
+      "after_path": "component.json",
+      "after_sha256": "f407271f4186725257b32cc5006db26362df5818c51618f8e07464f2c07436f2"
+    },
+    {
+      "before_path": "rtl/all.f",
+      "before_sha256": "fb5e924e0395996d0ec1cc1c527736bddba87401ecfcc9a8496e2e265184491d",
+      "after_path": "rtl/all.f",
+      "after_sha256": "fd5e61f792533f0c9c9f45271daae9bd699d44b128f718a5fc50a0fa677379c3"
+    },
+    {
+      "before_path": "rtl/native.f",
+      "before_sha256": "bf191487eee59b33ad95490f9c50916c2cbdb4bdc3d94187167de79f95bdd6b1",
+      "after_path": "rtl/native.f",
+      "after_sha256": "3d0611252b7253c09d313466ce878616fc222a26d2d4c9baf6f867584b39b8af"
+    },
+    {
+      "before_path": "rtl/video/pega1a_cells.sv",
+      "before_sha256": "cba983f61317d748349d2c81a492dbcbbe5510f33fbae92ed5fa6455d9097fbf",
+      "after_path": "rtl/palim_pega1a_cells.sv",
+      "after_sha256": "79614993226e88dd073d7070aa60183e0bc86fd2e2a3c31805726d613a155a0b"
+    },
+    {
+      "before_path": "rtl/video/pega1a_device.sv",
+      "before_sha256": "b164b58ca875ff844f96b77b9579c7a6d39d3481912f4b7871f00b0373fa715b",
+      "after_path": "rtl/palim_pega1a_device.sv",
+      "after_sha256": "3433f021c4755cb59ea31f87e4f5d7ce536bb7212e12d1de0e322d90494ab2b9"
+    },
+    {
+      "before_path": "rtl/video/pega1a_font_cache.sv",
+      "before_sha256": "9137e21262c3eb652ecd74520305a89c2e01d5436f8e061e068f4493912ccb61",
+      "after_path": "rtl/palim_pega1a_font_cache.sv",
+      "after_sha256": "28fac5d10121a960186fc72c3bc19f6b6b56ada6753aeb399fed256484eeb605"
+    },
+    {
+      "before_path": "rtl/video/pega1a_font_shadow.sv",
+      "before_sha256": "4fbaf8f978ce1ad5c911a3c16a93ed6dafe4e3c71dfb1207c3f6f16548604233",
+      "after_path": "rtl/palim_pega1a_font_shadow.sv",
+      "after_sha256": "02796d610304a5aa24e3c7e2f94a0ea96bc258353d091ace6a1f1bb1d9fc0f7e"
+    },
+    {
+      "before_path": "rtl/video/pega1a_frontend.sv",
+      "before_sha256": "96cb770643050e2cfccebe4c15b3a026e55f942c606482f366ff3a5bcacb30a9",
+      "after_path": "rtl/palim_pega1a_frontend.sv",
+      "after_sha256": "3b81c824a06870d6197de7d33d6bd384ab3b9d674aa1b777c8fe962e585c52a7"
+    },
+    {
+      "before_path": "rtl/video/pega1a_iga.sv",
+      "before_sha256": "e237548bd0f64ca58820ad07c00ddf2df6448ab1f4dd492c94e5bb73e12344b3",
+      "after_path": "rtl/palim_pega1a_iga.sv",
+      "after_sha256": "c7645672fcbc983b773db9009ba8c74b735f34ae6a70a512e4add36132d84339"
+    },
+    {
+      "before_path": "rtl/video/pega1a_mapper.sv",
+      "before_sha256": "f3ccaffa63eafa48d31a3f6ebe9bf7ff9e3ac935585f21662da24777991a13c6",
+      "after_path": "rtl/palim_pega1a_mapper.sv",
+      "after_sha256": "a0ad7aeeb7b589610d11f3c8a021e6ec16addc9a10881972c222b024c9d8fc66"
+    },
+    {
+      "before_path": "rtl/video/pega1a_planar.sv",
+      "before_sha256": "90005ef42944684f623fd950b65fa1d6025d6d255d5fedffe3c318070e6cde17",
+      "after_path": "rtl/palim_pega1a_planar.sv",
+      "after_sha256": "1609e84fb953a58c3bc5b7066ab6c766eee81bf53b18a8251ed7ed1415020860"
+    },
+    {
+      "before_path": "rtl/video/pega1a_registers.sv",
+      "before_sha256": "007f0cafebfa999aff22ec028e8fa5e6871500ded5b4c112843568923c8ea0fd",
+      "after_path": "rtl/palim_pega1a_registers.sv",
+      "after_sha256": "c645ff153477005d44847b71e8e7ca87aa0525b682299b0c6cdea6cf9451686a"
+    },
+    {
+      "before_path": "rtl/video/pega1a_renderer.sv",
+      "before_sha256": "582522dcd1b66206935e161125ad6c6b06270f8fa935c157d1129c52f60a738d",
+      "after_path": "rtl/palim_pega1a_renderer.sv",
+      "after_sha256": "70b46e81308dc247aa7b4030d708dd29de6a8fd6305f6d622849dbfa5cd54b9c"
+    },
+    {
+      "before_path": "rtl/video/pega1a_timing.sv",
+      "before_sha256": "8c473fc2d7a2d37a92e143980af067b5a7d6032647f9e6c55670d2711d25eb72",
+      "after_path": "rtl/palim_pega1a_timing.sv",
+      "after_sha256": "70f0f0139369be165b777e02785e2051116b08d968624592aa41ee82d2331ec1"
+    },
+    {
+      "before_path": "sim/pega1a_cells_test.cpp",
+      "before_sha256": "7c356fe32a71c1a554dff9cd95a1977f035119c34d0f53a2b63aae1b0e5a1556",
+      "after_path": "sim/palim_pega1a_cells_test.cpp",
+      "after_sha256": "8c74411e8d3234190b539477148ed5bdf73895813164ad70491af90b31b8355e"
+    },
+    {
+      "before_path": "sim/pega1a_font_cache_test.cpp",
+      "before_sha256": "75b71a0dc5f0aa96194c4eea874202cdc82c4cb087a6ce08a0c845de20e15e2c",
+      "after_path": "sim/palim_pega1a_font_cache_test.cpp",
+      "after_sha256": "8a1a12cf162dfe1e02d717d8b21d80cbdd2ea171ba174f9eec5f8a789ef7d725"
+    },
+    {
+      "before_path": "sim/pega1a_font_shadow_test.cpp",
+      "before_sha256": "2f5b166a8d06af0846f621475e7161b8363ddcefcd14c005d7178890270195bd",
+      "after_path": "sim/palim_pega1a_font_shadow_test.cpp",
+      "after_sha256": "ce51472cd31e08e459df5e46756ea51a2336e8acdadbef9f45c972eb92aa6f81"
+    },
+    {
+      "before_path": "sim/pega1a_native_test.cpp",
+      "before_sha256": "7c489bcefbc81e1c55ad0e3e388bd3766a64aaa13478a162d2de0437d60264ec",
+      "after_path": "sim/palim_pega1a_native_test.cpp",
+      "after_sha256": "41c4120b5ce0b0069b4fa2ddbb82130027618920b25340704c0630fa2e027f5b"
+    },
+    {
+      "before_path": "sim/pega1a_register_contract_test.cpp",
+      "before_sha256": "07621ca0b8dac398fccff40a649fe8a9d527c25005d5e1637e15742c72e8859c",
+      "after_path": "sim/palim_pega1a_register_contract_test.cpp",
+      "after_sha256": "fb4943a70deb8f6c057c7c9244c371512f0e732b7ed20c999149b6683d2007a4"
+    },
+    {
+      "before_path": "sim/pega1a_test.cpp",
+      "before_sha256": "248da58de8e6aed8fe2acb67450f9baf75c9f0243ac5efd91491b7b4899d0e94",
+      "after_path": "sim/palim_pega1a_test.cpp",
+      "after_sha256": "23ce82e0bed0ba52cf788c4c16e2a1a17b580eba9fc0d81c521106e5aade8ecb"
+    },
+    {
+      "before_path": "sim/pega1a_text_test.cpp",
+      "before_sha256": "346a1669acbd840d6cf9993779a93e81d82c27cfd540a94f0556a389b77306b1",
+      "after_path": "sim/palim_pega1a_text_test.cpp",
+      "after_sha256": "c794c2d34feba8bd5830497ab1c87888f1c0d79de2cbbfad17e05a6ff9660d1b"
+    },
+    {
+      "before_path": "tools/run_tests.py",
+      "before_sha256": "d74634fb61330d86ef28ac71f482a70610bacba0e9a5fe612cb0873fa6b99e16",
+      "after_path": "tools/run_tests.py",
+      "after_sha256": "f4841c5041e638bf173dfab148e3bd0b0e3811a9f5cb70d0a7961f25f4939c9c"
+    }
+  ]
+}

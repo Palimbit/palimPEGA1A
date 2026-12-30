@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-13",
+  "base_revision": "63a7c7028cd8e260e51d6633822e6e2ba58a0509",
+  "qualified_derivatives": {
+    "rtl/video/pega1a_device.sv": {
+      "consumer_sha256": "ea19221ea14e037362174494a0cc8ae567601d7f97bf0188cbb6d9a1007374ed",
+      "normalized_sha256": "b164b58ca875ff844f96b77b9579c7a6d39d3481912f4b7871f00b0373fa715b",
+      "transformation": "CRLF to LF only; otherwise original qualified local bytes."
+    },
+    "rtl/video/pega1a_mapper.sv": {
+      "consumer_sha256": "cca4873ae4fa630914e194b5366f829782c3e041781ce904c2043b8f918991c0",
+      "normalized_sha256": "f3ccaffa63eafa48d31a3f6ebe9bf7ff9e3ac935585f21662da24777991a13c6",
+      "transformation": "CRLF to LF only; otherwise original qualified local bytes."
+    },
+    "rtl/video/pega1a_renderer.sv": {
+      "consumer_sha256": "9d2d97444cb4d4248a8b91b80d264ab178246cd66500c264ab23b19ec645e90f",
+      "normalized_sha256": "582522dcd1b66206935e161125ad6c6b06270f8fa935c157d1129c52f60a738d",
+      "transformation": "CRLF to LF only; otherwise original qualified local bytes."
+    }
+  },
+  "scope": "Promote existing PC1640 CGA addressing/cursor fixes, not the font-cache experiment. Same ports, capacities and cycles.",
+  "license": "MIT; original authorship, ORIGIN.json and HISTORY.json retained",
+  "physical_validation_claimed": false,
+  "native_test_intake": {
+    "asset_id": "pc1640-menu-cga640-20261104-source-and-tests-zip",
+    "archive_sha256": "9e1bc109fb3abf98b661b6bd33d3db409b3a3521ca20e7a353108a7792a0d118",
+    "member": "verification/pega/pega1a_native_test.cpp",
+    "member_sha256": "79f96a1734d0da187fbe65715ecf7392afe9ae19ccf9e723c98911575de909a7",
+    "rights": "Project-authored MIT test; register values and generated patterns, no BIOS/font/disk image payload."
+  }
+}

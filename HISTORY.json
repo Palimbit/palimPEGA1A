@@ -1,0 +1,155 @@
+{
+  "source_commit": "75e3089bcfac864fc622ab13fc0ef06a6b55fdbd",
+  "note": "Original path history retained as metadata; snapshot extraction, not a fabricated clean-room or full Git-history rewrite.",
+  "files": [
+    {
+      "path": "rtl/video/pega1a_cells.sv",
+      "commits": [
+        "26d76f70c7a821171594f06630673faa1ff50cce rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-25T21:15:19+01:00 Implement native PC1640 board and PEGA1A boot laboratory"
+      ]
+    },
+    {
+      "path": "rtl/video/pega1a_device.sv",
+      "commits": [
+        "26d76f70c7a821171594f06630673faa1ff50cce rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-25T21:15:19+01:00 Implement native PC1640 board and PEGA1A boot laboratory"
+      ]
+    },
+    {
+      "path": "rtl/video/pega1a_font_cache.sv",
+      "commits": [
+        "af32812073374197181c52f01ccbac8b8b4cc2e8 rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-26T21:34:15+01:00 Recover SiDi expansion room with RTC and cache metadata RAM",
+        "550dbb218db27cfc25d0e6653de749b4b98f387a rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-26T18:34:05+01:00 Reduce SiDi font RAM with a coherent glyph cache"
+      ]
+    },
+    {
+      "path": "rtl/video/pega1a_font_shadow.sv",
+      "commits": [
+        "26d76f70c7a821171594f06630673faa1ff50cce rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-25T21:15:19+01:00 Implement native PC1640 board and PEGA1A boot laboratory"
+      ]
+    },
+    {
+      "path": "rtl/video/pega1a_frontend.sv",
+      "commits": [
+        "647c493c399bea8792fa8ce0ab4d1cdc24e7607e rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-25T18:15:40+01:00 feat(pc1640): implement initial PEGA1A register and planar front end"
+      ]
+    },
+    {
+      "path": "rtl/video/pega1a_iga.sv",
+      "commits": [
+        "550dbb218db27cfc25d0e6653de749b4b98f387a rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-26T18:34:05+01:00 Reduce SiDi font RAM with a coherent glyph cache",
+        "26d76f70c7a821171594f06630673faa1ff50cce rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-25T21:15:19+01:00 Implement native PC1640 board and PEGA1A boot laboratory"
+      ]
+    },
+    {
+      "path": "rtl/video/pega1a_mapper.sv",
+      "commits": [
+        "26d76f70c7a821171594f06630673faa1ff50cce rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-25T21:15:19+01:00 Implement native PC1640 board and PEGA1A boot laboratory"
+      ]
+    },
+    {
+      "path": "rtl/video/pega1a_planar.sv",
+      "commits": [
+        "647c493c399bea8792fa8ce0ab4d1cdc24e7607e rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-25T18:15:40+01:00 feat(pc1640): implement initial PEGA1A register and planar front end"
+      ]
+    },
+    {
+      "path": "rtl/video/pega1a_registers.sv",
+      "commits": [
+        "e81fac01f115027f35aea73bfa7b0a8f45052edb rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-25T21:50:52+01:00 Correct MC6845 CRTC access range and qualify PEGA register contract",
+        "647c493c399bea8792fa8ce0ab4d1cdc24e7607e rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-25T18:15:40+01:00 feat(pc1640): implement initial PEGA1A register and planar front end"
+      ]
+    },
+    {
+      "path": "rtl/video/pega1a_renderer.sv",
+      "commits": [
+        "550dbb218db27cfc25d0e6653de749b4b98f387a rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-26T18:34:05+01:00 Reduce SiDi font RAM with a coherent glyph cache",
+        "b6ad3082eda7a060f709b000453f2045f5ab7057 rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-26T08:09:53+01:00 Correct EGA cursor displacement and split-screen register selection",
+        "448b3f9a52efa94fd437ac4f7798e5aab371782d rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-25T23:08:08+01:00 Correct inverse monochrome attributes and expand PEGA text contracts",
+        "26d76f70c7a821171594f06630673faa1ff50cce rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-25T21:15:19+01:00 Implement native PC1640 board and PEGA1A boot laboratory"
+      ]
+    },
+    {
+      "path": "rtl/video/pega1a_timing.sv",
+      "commits": [
+        "26d76f70c7a821171594f06630673faa1ff50cce rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-25T21:15:19+01:00 Implement native PC1640 board and PEGA1A boot laboratory"
+      ]
+    },
+    {
+      "path": "sim/pega1a_cells_test.cpp",
+      "commits": [
+        "26d76f70c7a821171594f06630673faa1ff50cce rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-25T21:15:19+01:00 Implement native PC1640 board and PEGA1A boot laboratory"
+      ]
+    },
+    {
+      "path": "sim/pega1a_font_cache_test.cpp",
+      "commits": [
+        "af32812073374197181c52f01ccbac8b8b4cc2e8 rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-26T21:34:15+01:00 Recover SiDi expansion room with RTC and cache metadata RAM",
+        "550dbb218db27cfc25d0e6653de749b4b98f387a rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-26T18:34:05+01:00 Reduce SiDi font RAM with a coherent glyph cache"
+      ]
+    },
+    {
+      "path": "sim/pega1a_font_shadow_test.cpp",
+      "commits": [
+        "26d76f70c7a821171594f06630673faa1ff50cce rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-25T21:15:19+01:00 Implement native PC1640 board and PEGA1A boot laboratory"
+      ]
+    },
+    {
+      "path": "sim/pega1a_native_test.cpp",
+      "commits": [
+        "af32812073374197181c52f01ccbac8b8b4cc2e8 rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-26T21:34:15+01:00 Recover SiDi expansion room with RTC and cache metadata RAM",
+        "b6ad3082eda7a060f709b000453f2045f5ab7057 rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-26T08:09:53+01:00 Correct EGA cursor displacement and split-screen register selection",
+        "26d76f70c7a821171594f06630673faa1ff50cce rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-25T21:15:19+01:00 Implement native PC1640 board and PEGA1A boot laboratory"
+      ]
+    },
+    {
+      "path": "sim/pega1a_register_contract_test.cpp",
+      "commits": [
+        "448b3f9a52efa94fd437ac4f7798e5aab371782d rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-25T23:08:08+01:00 Correct inverse monochrome attributes and expand PEGA text contracts",
+        "e81fac01f115027f35aea73bfa7b0a8f45052edb rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-25T21:50:52+01:00 Correct MC6845 CRTC access range and qualify PEGA register contract"
+      ]
+    },
+    {
+      "path": "sim/pega1a_test.cpp",
+      "commits": [
+        "647c493c399bea8792fa8ce0ab4d1cdc24e7607e rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-25T18:15:40+01:00 feat(pc1640): implement initial PEGA1A register and planar front end"
+      ]
+    },
+    {
+      "path": "sim/pega1a_text_test.cpp",
+      "commits": [
+        "b6ad3082eda7a060f709b000453f2045f5ab7057 rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-26T08:09:53+01:00 Correct EGA cursor displacement and split-screen register selection",
+        "448b3f9a52efa94fd437ac4f7798e5aab371782d rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-25T23:08:08+01:00 Correct inverse monochrome attributes and expand PEGA text contracts"
+      ]
+    },
+    {
+      "path": "docs/pega1a-first-stage.md",
+      "commits": [
+        "647c493c399bea8792fa8ce0ab4d1cdc24e7607e rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-25T18:15:40+01:00 feat(pc1640): implement initial PEGA1A register and planar front end"
+      ]
+    },
+    {
+      "path": "docs/pega1a-text-fidelity.md",
+      "commits": [
+        "448b3f9a52efa94fd437ac4f7798e5aab371782d rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-25T23:08:08+01:00 Correct inverse monochrome attributes and expand PEGA text contracts"
+      ]
+    },
+    {
+      "path": "docs/pega1a-cursor-split-fidelity.md",
+      "commits": [
+        "b6ad3082eda7a060f709b000453f2045f5ab7057 rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-26T08:09:53+01:00 Correct EGA cursor displacement and split-screen register selection"
+      ]
+    },
+    {
+      "path": "docs/pega1a-register-fidelity.md",
+      "commits": [
+        "e81fac01f115027f35aea73bfa7b0a8f45052edb rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-25T21:50:52+01:00 Correct MC6845 CRTC access range and qualify PEGA register contract"
+      ]
+    },
+    {
+      "path": "LICENSE",
+      "commits": [
+        "cfe5e68a479702ee70f5390ac533efb6d2e8b778 rtzor <73038556+rtzor@users.noreply.github.com> 2026-10-25T17:54:43+01:00 chore: preserve independent PC1512 source baseline for PC1640"
+      ]
+    }
+  ]
+}

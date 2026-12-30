@@ -1,0 +1,246 @@
+{
+  "schema": "palimbit-fpga-extraction-v1",
+  "date": "2026-10-27",
+  "source_repository": "independent local pc1640-fpga",
+  "source_commit": "75e3089bcfac864fc622ab13fc0ef06a6b55fdbd",
+  "source_branch": "research/amstrad-pc1640",
+  "owner_authorization": "Extract reusable PEGA1A and HD components into private Palimbit repositories, then consume as pinned submodules.",
+  "reference_test_repository_commit": null,
+  "reference_test_working_snapshot": false,
+  "files": [
+    {
+      "original_repository": "pc1640-fpga",
+      "original_path": "rtl/video/pega1a_cells.sv",
+      "original_sha256": "cba983f61317d748349d2c81a492dbcbbe5510f33fbae92ed5fa6455d9097fbf",
+      "path": "rtl/video/pega1a_cells.sv",
+      "extracted_sha256": "cba983f61317d748349d2c81a492dbcbbe5510f33fbae92ed5fa6455d9097fbf",
+      "transforms": [
+        "UTF-8 text line endings normalized to LF"
+      ]
+    },
+    {
+      "original_repository": "pc1640-fpga",
+      "original_path": "rtl/video/pega1a_device.sv",
+      "original_sha256": "4c24d1b412729626b89e72b751e817c22b930dd7bcfe8c133c13d769dabbfffb",
+      "path": "rtl/video/pega1a_device.sv",
+      "extracted_sha256": "aa9919520099b83a41ce735d9e16ae158f48602723a9a25f936f1396e77dc136",
+      "transforms": [
+        "UTF-8 text line endings normalized to LF"
+      ]
+    },
+    {
+      "original_repository": "pc1640-fpga",
+      "original_path": "rtl/video/pega1a_font_cache.sv",
+      "original_sha256": "ee97c3c2c623971b6070bff4bf5b0d28451feab95f16c5d5bf892718df0c5a0a",
+      "path": "rtl/video/pega1a_font_cache.sv",
+      "extracted_sha256": "9137e21262c3eb652ecd74520305a89c2e01d5436f8e061e068f4493912ccb61",
+      "transforms": [
+        "UTF-8 text line endings normalized to LF"
+      ]
+    },
+    {
+      "original_repository": "pc1640-fpga",
+      "original_path": "rtl/video/pega1a_font_shadow.sv",
+      "original_sha256": "4fbaf8f978ce1ad5c911a3c16a93ed6dafe4e3c71dfb1207c3f6f16548604233",
+      "path": "rtl/video/pega1a_font_shadow.sv",
+      "extracted_sha256": "4fbaf8f978ce1ad5c911a3c16a93ed6dafe4e3c71dfb1207c3f6f16548604233",
+      "transforms": [
+        "UTF-8 text line endings normalized to LF"
+      ]
+    },
+    {
+      "original_repository": "pc1640-fpga",
+      "original_path": "rtl/video/pega1a_frontend.sv",
+      "original_sha256": "96cb770643050e2cfccebe4c15b3a026e55f942c606482f366ff3a5bcacb30a9",
+      "path": "rtl/video/pega1a_frontend.sv",
+      "extracted_sha256": "96cb770643050e2cfccebe4c15b3a026e55f942c606482f366ff3a5bcacb30a9",
+      "transforms": [
+        "UTF-8 text line endings normalized to LF"
+      ]
+    },
+    {
+      "original_repository": "pc1640-fpga",
+      "original_path": "rtl/video/pega1a_iga.sv",
+      "original_sha256": "a4fc2cb16aa96461b4bf0f95fcadbeb0626f29b83a58c3f45ab470434ddc335f",
+      "path": "rtl/video/pega1a_iga.sv",
+      "extracted_sha256": "e237548bd0f64ca58820ad07c00ddf2df6448ab1f4dd492c94e5bb73e12344b3",
+      "transforms": [
+        "UTF-8 text line endings normalized to LF"
+      ]
+    },
+    {
+      "original_repository": "pc1640-fpga",
+      "original_path": "rtl/video/pega1a_mapper.sv",
+      "original_sha256": "729c7c0a6f0a59100ff353adbc6ea7edd01156964e8d5bc68c632000995342ed",
+      "path": "rtl/video/pega1a_mapper.sv",
+      "extracted_sha256": "729c7c0a6f0a59100ff353adbc6ea7edd01156964e8d5bc68c632000995342ed",
+      "transforms": [
+        "UTF-8 text line endings normalized to LF"
+      ]
+    },
+    {
+      "original_repository": "pc1640-fpga",
+      "original_path": "rtl/video/pega1a_planar.sv",
+      "original_sha256": "90005ef42944684f623fd950b65fa1d6025d6d255d5fedffe3c318070e6cde17",
+      "path": "rtl/video/pega1a_planar.sv",
+      "extracted_sha256": "90005ef42944684f623fd950b65fa1d6025d6d255d5fedffe3c318070e6cde17",
+      "transforms": [
+        "UTF-8 text line endings normalized to LF"
+      ]
+    },
+    {
+      "original_repository": "pc1640-fpga",
+      "original_path": "rtl/video/pega1a_registers.sv",
+      "original_sha256": "007f0cafebfa999aff22ec028e8fa5e6871500ded5b4c112843568923c8ea0fd",
+      "path": "rtl/video/pega1a_registers.sv",
+      "extracted_sha256": "007f0cafebfa999aff22ec028e8fa5e6871500ded5b4c112843568923c8ea0fd",
+      "transforms": [
+        "UTF-8 text line endings normalized to LF"
+      ]
+    },
+    {
+      "original_repository": "pc1640-fpga",
+      "original_path": "rtl/video/pega1a_renderer.sv",
+      "original_sha256": "b044c870f7d33cf54e6e4db3fac10a42e7b216f679fd8e3918b6ad44cd2c0f6b",
+      "path": "rtl/video/pega1a_renderer.sv",
+      "extracted_sha256": "dc57e072f91907ef0329815cf869ad7366a3de3dcc6fb1b30ea83e2e07434595",
+      "transforms": [
+        "UTF-8 text line endings normalized to LF"
+      ]
+    },
+    {
+      "original_repository": "pc1640-fpga",
+      "original_path": "rtl/video/pega1a_timing.sv",
+      "original_sha256": "81f702b39a0d06cebb0b078b68629a060aab31caba6d8128d763a2d22b2b6bcc",
+      "path": "rtl/video/pega1a_timing.sv",
+      "extracted_sha256": "8c473fc2d7a2d37a92e143980af067b5a7d6032647f9e6c55670d2711d25eb72",
+      "transforms": [
+        "UTF-8 text line endings normalized to LF"
+      ]
+    },
+    {
+      "original_repository": "pc1640-fpga",
+      "original_path": "sim/pega1a_cells_test.cpp",
+      "original_sha256": "7c356fe32a71c1a554dff9cd95a1977f035119c34d0f53a2b63aae1b0e5a1556",
+      "path": "sim/pega1a_cells_test.cpp",
+      "extracted_sha256": "7c356fe32a71c1a554dff9cd95a1977f035119c34d0f53a2b63aae1b0e5a1556",
+      "transforms": [
+        "UTF-8 text line endings normalized to LF"
+      ]
+    },
+    {
+      "original_repository": "pc1640-fpga",
+      "original_path": "sim/pega1a_font_cache_test.cpp",
+      "original_sha256": "75b71a0dc5f0aa96194c4eea874202cdc82c4cb087a6ce08a0c845de20e15e2c",
+      "path": "sim/pega1a_font_cache_test.cpp",
+      "extracted_sha256": "75b71a0dc5f0aa96194c4eea874202cdc82c4cb087a6ce08a0c845de20e15e2c",
+      "transforms": [
+        "UTF-8 text line endings normalized to LF"
+      ]
+    },
+    {
+      "original_repository": "pc1640-fpga",
+      "original_path": "sim/pega1a_font_shadow_test.cpp",
+      "original_sha256": "2f5b166a8d06af0846f621475e7161b8363ddcefcd14c005d7178890270195bd",
+      "path": "sim/pega1a_font_shadow_test.cpp",
+      "extracted_sha256": "2f5b166a8d06af0846f621475e7161b8363ddcefcd14c005d7178890270195bd",
+      "transforms": [
+        "UTF-8 text line endings normalized to LF"
+      ]
+    },
+    {
+      "original_repository": "pc1640-fpga",
+      "original_path": "sim/pega1a_native_test.cpp",
+      "original_sha256": "ce060a8d2f61891199f4b8129d3f6e276dc150d8b431d51b189c17f76aee376e",
+      "path": "sim/pega1a_native_test.cpp",
+      "extracted_sha256": "a10b99ee0d079f06a605b4a54236bf9d356840f05d3dbe1da0024a6f6f13a207",
+      "transforms": [
+        "UTF-8 text line endings normalized to LF"
+      ]
+    },
+    {
+      "original_repository": "pc1640-fpga",
+      "original_path": "sim/pega1a_register_contract_test.cpp",
+      "original_sha256": "07621ca0b8dac398fccff40a649fe8a9d527c25005d5e1637e15742c72e8859c",
+      "path": "sim/pega1a_register_contract_test.cpp",
+      "extracted_sha256": "07621ca0b8dac398fccff40a649fe8a9d527c25005d5e1637e15742c72e8859c",
+      "transforms": [
+        "UTF-8 text line endings normalized to LF"
+      ]
+    },
+    {
+      "original_repository": "pc1640-fpga",
+      "original_path": "sim/pega1a_test.cpp",
+      "original_sha256": "248da58de8e6aed8fe2acb67450f9baf75c9f0243ac5efd91491b7b4899d0e94",
+      "path": "sim/pega1a_test.cpp",
+      "extracted_sha256": "248da58de8e6aed8fe2acb67450f9baf75c9f0243ac5efd91491b7b4899d0e94",
+      "transforms": [
+        "UTF-8 text line endings normalized to LF"
+      ]
+    },
+    {
+      "original_repository": "pc1640-fpga",
+      "original_path": "sim/pega1a_text_test.cpp",
+      "original_sha256": "5eefa4ab12ea380da2a465ef21261158cb22f41d0c43427ebb64bfad4b332cb5",
+      "path": "sim/pega1a_text_test.cpp",
+      "extracted_sha256": "99f0bdd19d0402ef4117ef5ab57140d6312bd4fd9d0d0e24cbb74b3cb7781b02",
+      "transforms": [
+        "UTF-8 text line endings normalized to LF"
+      ]
+    },
+    {
+      "original_repository": "pc1640-fpga",
+      "original_path": "docs/pega1a-first-stage.md",
+      "original_sha256": "01facac91b2281ea8970761f543c960ffc14325cbdd6b5507ba30176621a2949",
+      "path": "docs/pega1a-first-stage.md",
+      "extracted_sha256": "01facac91b2281ea8970761f543c960ffc14325cbdd6b5507ba30176621a2949",
+      "transforms": [
+        "UTF-8 text line endings normalized to LF"
+      ]
+    },
+    {
+      "original_repository": "pc1640-fpga",
+      "original_path": "docs/pega1a-text-fidelity.md",
+      "original_sha256": "c253ae95d60d2e29ae1c3606370aee24ee7934885ab5c55a8bc814c74ab9dd0b",
+      "path": "docs/pega1a-text-fidelity.md",
+      "extracted_sha256": "c253ae95d60d2e29ae1c3606370aee24ee7934885ab5c55a8bc814c74ab9dd0b",
+      "transforms": [
+        "UTF-8 text line endings normalized to LF"
+      ]
+    },
+    {
+      "original_repository": "pc1640-fpga",
+      "original_path": "docs/pega1a-cursor-split-fidelity.md",
+      "original_sha256": "804e385cfd45c333ec160008cbd8f6a158d6f1858389cf7a3da30316b654926e",
+      "path": "docs/pega1a-cursor-split-fidelity.md",
+      "extracted_sha256": "85635acf8d624082edc42ebf9ca27ed471096731387919a1215044ae4341ddfd",
+      "transforms": [
+        "UTF-8 text line endings normalized to LF"
+      ]
+    },
+    {
+      "original_repository": "pc1640-fpga",
+      "original_path": "docs/pega1a-register-fidelity.md",
+      "original_sha256": "12f13d75ecf43daba6c30e35f2821e8257ea3b030c9670d55741aa4ebadc4c4c",
+      "path": "docs/pega1a-register-fidelity.md",
+      "extracted_sha256": "12f13d75ecf43daba6c30e35f2821e8257ea3b030c9670d55741aa4ebadc4c4c",
+      "transforms": [
+        "UTF-8 text line endings normalized to LF"
+      ]
+    },
+    {
+      "original_repository": "pc1640-fpga",
+      "original_path": "LICENSE",
+      "original_sha256": "7b663f946dc50f3ecbd3c16689ad5d3b0288942ae7025aa87dbe1215d4996e23",
+      "path": "LICENSE",
+      "extracted_sha256": "927ff83da6b35e6bc15d1e5eb4d1a76c5707d90b6fe1d631a90414424828e8a3",
+      "transforms": [
+        "UTF-8 text line endings normalized to LF"
+      ]
+    }
+  ],
+  "functional_RTL_changes": false,
+  "HDL_top_rename": null,
+  "physical_hardware_validated": false,
+  "firmware_embedded": false
+}

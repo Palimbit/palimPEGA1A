@@ -1,0 +1,348 @@
+{
+  "schema": "palimbit-extraction-validation-v1",
+  "date": "2026-10-27",
+  "physical_hardware_validated": false,
+  "ROMs_used": false,
+  "summaries": [
+    {
+      "schema": "palimbit-component-tests-v1",
+      "component": "palimPEGA1A",
+      "verilator_version": "Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260702",
+      "passed": true,
+      "physical_hardware_validated": false,
+      "firmware_used": false,
+      "tests": [
+        {
+          "suite": "frontend",
+          "parameters": {},
+          "negative": null,
+          "passed": true,
+          "observation": {
+            "passed": true,
+            "cases": 296108,
+            "checks": 3976983,
+            "modeled_VRAM_bytes_exercised": 262144,
+            "memory_commands": 561198,
+            "memory_reads": 282651,
+            "memory_writes": 278547,
+            "service_ticks": 2815976
+          },
+          "source_sha256": {
+            "rtl/video/pega1a_cells.sv": "cba983f61317d748349d2c81a492dbcbbe5510f33fbae92ed5fa6455d9097fbf",
+            "rtl/video/pega1a_device.sv": "aa9919520099b83a41ce735d9e16ae158f48602723a9a25f936f1396e77dc136",
+            "rtl/video/pega1a_font_cache.sv": "9137e21262c3eb652ecd74520305a89c2e01d5436f8e061e068f4493912ccb61",
+            "rtl/video/pega1a_font_shadow.sv": "4fbaf8f978ce1ad5c911a3c16a93ed6dafe4e3c71dfb1207c3f6f16548604233",
+            "rtl/video/pega1a_frontend.sv": "96cb770643050e2cfccebe4c15b3a026e55f942c606482f366ff3a5bcacb30a9",
+            "rtl/video/pega1a_iga.sv": "e237548bd0f64ca58820ad07c00ddf2df6448ab1f4dd492c94e5bb73e12344b3",
+            "rtl/video/pega1a_mapper.sv": "729c7c0a6f0a59100ff353adbc6ea7edd01156964e8d5bc68c632000995342ed",
+            "rtl/video/pega1a_planar.sv": "90005ef42944684f623fd950b65fa1d6025d6d255d5fedffe3c318070e6cde17",
+            "rtl/video/pega1a_registers.sv": "007f0cafebfa999aff22ec028e8fa5e6871500ded5b4c112843568923c8ea0fd",
+            "rtl/video/pega1a_renderer.sv": "dc57e072f91907ef0329815cf869ad7366a3de3dcc6fb1b30ea83e2e07434595",
+            "rtl/video/pega1a_timing.sv": "8c473fc2d7a2d37a92e143980af067b5a7d6032647f9e6c55670d2711d25eb72",
+            "sim/pega1a_test.cpp": "248da58de8e6aed8fe2acb67450f9baf75c9f0243ac5efd91491b7b4899d0e94",
+            "component.json": "175ecd30bcc11bcc726708a19316fd8c1869757687df925e5182363cba5924d4",
+            "ORIGIN.json": "651a1d4e6c5843078be503ae78f754e6f6ebfd6c2d57d144a6b968a452e1c2a4",
+            "tools/run_tests.py": "26b746cc2a06019fae62e77e59b9512240247daf5e509c17cbf7c99961fc03e7"
+          },
+          "result_sha256": "68d9b11274a38b07374d8ab7f4c90184258c242abfa99469ad53a127105bfb0e"
+        },
+        {
+          "suite": "registers",
+          "parameters": {},
+          "negative": null,
+          "passed": true,
+          "observation": {
+            "schema": "pega1a-register-contract-v1",
+            "passed": true,
+            "cases": 66180,
+            "checks": 1676606,
+            "physical_hardware_validated": false
+          },
+          "source_sha256": {
+            "rtl/video/pega1a_cells.sv": "cba983f61317d748349d2c81a492dbcbbe5510f33fbae92ed5fa6455d9097fbf",
+            "rtl/video/pega1a_device.sv": "aa9919520099b83a41ce735d9e16ae158f48602723a9a25f936f1396e77dc136",
+            "rtl/video/pega1a_font_cache.sv": "9137e21262c3eb652ecd74520305a89c2e01d5436f8e061e068f4493912ccb61",
+            "rtl/video/pega1a_font_shadow.sv": "4fbaf8f978ce1ad5c911a3c16a93ed6dafe4e3c71dfb1207c3f6f16548604233",
+            "rtl/video/pega1a_frontend.sv": "96cb770643050e2cfccebe4c15b3a026e55f942c606482f366ff3a5bcacb30a9",
+            "rtl/video/pega1a_iga.sv": "e237548bd0f64ca58820ad07c00ddf2df6448ab1f4dd492c94e5bb73e12344b3",
+            "rtl/video/pega1a_mapper.sv": "729c7c0a6f0a59100ff353adbc6ea7edd01156964e8d5bc68c632000995342ed",
+            "rtl/video/pega1a_planar.sv": "90005ef42944684f623fd950b65fa1d6025d6d255d5fedffe3c318070e6cde17",
+            "rtl/video/pega1a_registers.sv": "007f0cafebfa999aff22ec028e8fa5e6871500ded5b4c112843568923c8ea0fd",
+            "rtl/video/pega1a_renderer.sv": "dc57e072f91907ef0329815cf869ad7366a3de3dcc6fb1b30ea83e2e07434595",
+            "rtl/video/pega1a_timing.sv": "8c473fc2d7a2d37a92e143980af067b5a7d6032647f9e6c55670d2711d25eb72",
+            "sim/pega1a_register_contract_test.cpp": "07621ca0b8dac398fccff40a649fe8a9d527c25005d5e1637e15742c72e8859c",
+            "component.json": "175ecd30bcc11bcc726708a19316fd8c1869757687df925e5182363cba5924d4",
+            "ORIGIN.json": "651a1d4e6c5843078be503ae78f754e6f6ebfd6c2d57d144a6b968a452e1c2a4",
+            "tools/run_tests.py": "26b746cc2a06019fae62e77e59b9512240247daf5e509c17cbf7c99961fc03e7"
+          },
+          "result_sha256": "cc9b36565b04f2b3ed2e3085969c47ef550e5170e243d9f65b48dcd2f018cca8"
+        },
+        {
+          "suite": "cells",
+          "parameters": {},
+          "negative": null,
+          "passed": true,
+          "observation": {
+            "schema": "pega1a-cell-arithmetic-v1",
+            "passed": true,
+            "checks": 65536
+          },
+          "source_sha256": {
+            "rtl/video/pega1a_cells.sv": "cba983f61317d748349d2c81a492dbcbbe5510f33fbae92ed5fa6455d9097fbf",
+            "rtl/video/pega1a_device.sv": "aa9919520099b83a41ce735d9e16ae158f48602723a9a25f936f1396e77dc136",
+            "rtl/video/pega1a_font_cache.sv": "9137e21262c3eb652ecd74520305a89c2e01d5436f8e061e068f4493912ccb61",
+            "rtl/video/pega1a_font_shadow.sv": "4fbaf8f978ce1ad5c911a3c16a93ed6dafe4e3c71dfb1207c3f6f16548604233",
+            "rtl/video/pega1a_frontend.sv": "96cb770643050e2cfccebe4c15b3a026e55f942c606482f366ff3a5bcacb30a9",
+            "rtl/video/pega1a_iga.sv": "e237548bd0f64ca58820ad07c00ddf2df6448ab1f4dd492c94e5bb73e12344b3",
+            "rtl/video/pega1a_mapper.sv": "729c7c0a6f0a59100ff353adbc6ea7edd01156964e8d5bc68c632000995342ed",
+            "rtl/video/pega1a_planar.sv": "90005ef42944684f623fd950b65fa1d6025d6d255d5fedffe3c318070e6cde17",
+            "rtl/video/pega1a_registers.sv": "007f0cafebfa999aff22ec028e8fa5e6871500ded5b4c112843568923c8ea0fd",
+            "rtl/video/pega1a_renderer.sv": "dc57e072f91907ef0329815cf869ad7366a3de3dcc6fb1b30ea83e2e07434595",
+            "rtl/video/pega1a_timing.sv": "8c473fc2d7a2d37a92e143980af067b5a7d6032647f9e6c55670d2711d25eb72",
+            "sim/pega1a_cells_test.cpp": "7c356fe32a71c1a554dff9cd95a1977f035119c34d0f53a2b63aae1b0e5a1556",
+            "component.json": "175ecd30bcc11bcc726708a19316fd8c1869757687df925e5182363cba5924d4",
+            "ORIGIN.json": "651a1d4e6c5843078be503ae78f754e6f6ebfd6c2d57d144a6b968a452e1c2a4",
+            "tools/run_tests.py": "26b746cc2a06019fae62e77e59b9512240247daf5e509c17cbf7c99961fc03e7"
+          },
+          "result_sha256": "57445f2eb250f23c88ba0ffd54729fb951916345454a600365b81056d460abdb"
+        },
+        {
+          "suite": "font-shadow",
+          "parameters": {},
+          "negative": null,
+          "passed": true,
+          "observation": {
+            "schema": "pega1a-font-shadow-test-v1",
+            "passed": true,
+            "checks": 32772,
+            "cached_bytes": 65536
+          },
+          "source_sha256": {
+            "rtl/video/pega1a_cells.sv": "cba983f61317d748349d2c81a492dbcbbe5510f33fbae92ed5fa6455d9097fbf",
+            "rtl/video/pega1a_device.sv": "aa9919520099b83a41ce735d9e16ae158f48602723a9a25f936f1396e77dc136",
+            "rtl/video/pega1a_font_cache.sv": "9137e21262c3eb652ecd74520305a89c2e01d5436f8e061e068f4493912ccb61",
+            "rtl/video/pega1a_font_shadow.sv": "4fbaf8f978ce1ad5c911a3c16a93ed6dafe4e3c71dfb1207c3f6f16548604233",
+            "rtl/video/pega1a_frontend.sv": "96cb770643050e2cfccebe4c15b3a026e55f942c606482f366ff3a5bcacb30a9",
+            "rtl/video/pega1a_iga.sv": "e237548bd0f64ca58820ad07c00ddf2df6448ab1f4dd492c94e5bb73e12344b3",
+            "rtl/video/pega1a_mapper.sv": "729c7c0a6f0a59100ff353adbc6ea7edd01156964e8d5bc68c632000995342ed",
+            "rtl/video/pega1a_planar.sv": "90005ef42944684f623fd950b65fa1d6025d6d255d5fedffe3c318070e6cde17",
+            "rtl/video/pega1a_registers.sv": "007f0cafebfa999aff22ec028e8fa5e6871500ded5b4c112843568923c8ea0fd",
+            "rtl/video/pega1a_renderer.sv": "dc57e072f91907ef0329815cf869ad7366a3de3dcc6fb1b30ea83e2e07434595",
+            "rtl/video/pega1a_timing.sv": "8c473fc2d7a2d37a92e143980af067b5a7d6032647f9e6c55670d2711d25eb72",
+            "sim/pega1a_font_shadow_test.cpp": "2f5b166a8d06af0846f621475e7161b8363ddcefcd14c005d7178890270195bd",
+            "component.json": "175ecd30bcc11bcc726708a19316fd8c1869757687df925e5182363cba5924d4",
+            "ORIGIN.json": "651a1d4e6c5843078be503ae78f754e6f6ebfd6c2d57d144a6b968a452e1c2a4",
+            "tools/run_tests.py": "26b746cc2a06019fae62e77e59b9512240247daf5e509c17cbf7c99961fc03e7"
+          },
+          "result_sha256": "92280b9a196ed1f7511ba96e5d2aa565706a4c7f84fbdf1b6958e19c39ed1fc3"
+        },
+        {
+          "suite": "font-cache",
+          "parameters": {},
+          "negative": null,
+          "passed": true,
+          "observation": {
+            "passed": true,
+            "cases": 496392,
+            "checks": 4064313,
+            "memory_reads": 81999,
+            "latencies": [
+              1,
+              7,
+              23
+            ],
+            "all_maps": 4,
+            "all_rows": 32,
+            "all_characters": 256,
+            "write_masks": 16
+          },
+          "source_sha256": {
+            "rtl/video/pega1a_cells.sv": "cba983f61317d748349d2c81a492dbcbbe5510f33fbae92ed5fa6455d9097fbf",
+            "rtl/video/pega1a_device.sv": "aa9919520099b83a41ce735d9e16ae158f48602723a9a25f936f1396e77dc136",
+            "rtl/video/pega1a_font_cache.sv": "9137e21262c3eb652ecd74520305a89c2e01d5436f8e061e068f4493912ccb61",
+            "rtl/video/pega1a_font_shadow.sv": "4fbaf8f978ce1ad5c911a3c16a93ed6dafe4e3c71dfb1207c3f6f16548604233",
+            "rtl/video/pega1a_frontend.sv": "96cb770643050e2cfccebe4c15b3a026e55f942c606482f366ff3a5bcacb30a9",
+            "rtl/video/pega1a_iga.sv": "e237548bd0f64ca58820ad07c00ddf2df6448ab1f4dd492c94e5bb73e12344b3",
+            "rtl/video/pega1a_mapper.sv": "729c7c0a6f0a59100ff353adbc6ea7edd01156964e8d5bc68c632000995342ed",
+            "rtl/video/pega1a_planar.sv": "90005ef42944684f623fd950b65fa1d6025d6d255d5fedffe3c318070e6cde17",
+            "rtl/video/pega1a_registers.sv": "007f0cafebfa999aff22ec028e8fa5e6871500ded5b4c112843568923c8ea0fd",
+            "rtl/video/pega1a_renderer.sv": "dc57e072f91907ef0329815cf869ad7366a3de3dcc6fb1b30ea83e2e07434595",
+            "rtl/video/pega1a_timing.sv": "8c473fc2d7a2d37a92e143980af067b5a7d6032647f9e6c55670d2711d25eb72",
+            "sim/pega1a_font_cache_test.cpp": "75b71a0dc5f0aa96194c4eea874202cdc82c4cb087a6ce08a0c845de20e15e2c",
+            "component.json": "175ecd30bcc11bcc726708a19316fd8c1869757687df925e5182363cba5924d4",
+            "ORIGIN.json": "651a1d4e6c5843078be503ae78f754e6f6ebfd6c2d57d144a6b968a452e1c2a4",
+            "tools/run_tests.py": "26b746cc2a06019fae62e77e59b9512240247daf5e509c17cbf7c99961fc03e7"
+          },
+          "result_sha256": "e9e2256270e779c4a2416d0562f4e6354157d08554a288259cc717c376b4d331"
+        },
+        {
+          "suite": "text",
+          "parameters": {},
+          "negative": null,
+          "passed": true,
+          "observation": {
+            "schema": "pega1a-text-attributes-v2",
+            "passed": true,
+            "cases": 9942,
+            "checks": 4275060,
+            "pixels": 1431648,
+            "physical_hardware_validated": false
+          },
+          "source_sha256": {
+            "rtl/video/pega1a_cells.sv": "cba983f61317d748349d2c81a492dbcbbe5510f33fbae92ed5fa6455d9097fbf",
+            "rtl/video/pega1a_device.sv": "aa9919520099b83a41ce735d9e16ae158f48602723a9a25f936f1396e77dc136",
+            "rtl/video/pega1a_font_cache.sv": "9137e21262c3eb652ecd74520305a89c2e01d5436f8e061e068f4493912ccb61",
+            "rtl/video/pega1a_font_shadow.sv": "4fbaf8f978ce1ad5c911a3c16a93ed6dafe4e3c71dfb1207c3f6f16548604233",
+            "rtl/video/pega1a_frontend.sv": "96cb770643050e2cfccebe4c15b3a026e55f942c606482f366ff3a5bcacb30a9",
+            "rtl/video/pega1a_iga.sv": "e237548bd0f64ca58820ad07c00ddf2df6448ab1f4dd492c94e5bb73e12344b3",
+            "rtl/video/pega1a_mapper.sv": "729c7c0a6f0a59100ff353adbc6ea7edd01156964e8d5bc68c632000995342ed",
+            "rtl/video/pega1a_planar.sv": "90005ef42944684f623fd950b65fa1d6025d6d255d5fedffe3c318070e6cde17",
+            "rtl/video/pega1a_registers.sv": "007f0cafebfa999aff22ec028e8fa5e6871500ded5b4c112843568923c8ea0fd",
+            "rtl/video/pega1a_renderer.sv": "dc57e072f91907ef0329815cf869ad7366a3de3dcc6fb1b30ea83e2e07434595",
+            "rtl/video/pega1a_timing.sv": "8c473fc2d7a2d37a92e143980af067b5a7d6032647f9e6c55670d2711d25eb72",
+            "sim/pega1a_text_test.cpp": "99f0bdd19d0402ef4117ef5ab57140d6312bd4fd9d0d0e24cbb74b3cb7781b02",
+            "component.json": "175ecd30bcc11bcc726708a19316fd8c1869757687df925e5182363cba5924d4",
+            "ORIGIN.json": "651a1d4e6c5843078be503ae78f754e6f6ebfd6c2d57d144a6b968a452e1c2a4",
+            "tools/run_tests.py": "26b746cc2a06019fae62e77e59b9512240247daf5e509c17cbf7c99961fc03e7"
+          },
+          "result_sha256": "d0bd1318bddedf0de96604336da8167f387bd27ea27cde4cf30b0e941173854a"
+        },
+        {
+          "suite": "video",
+          "parameters": {},
+          "negative": null,
+          "passed": true,
+          "observation": {
+            "schema": "pega1a-native-test-v1",
+            "checks": 7717530,
+            "pixels": 3222560,
+            "passed": true,
+            "physical_hardware_validated": false
+          },
+          "source_sha256": {
+            "rtl/video/pega1a_cells.sv": "cba983f61317d748349d2c81a492dbcbbe5510f33fbae92ed5fa6455d9097fbf",
+            "rtl/video/pega1a_device.sv": "aa9919520099b83a41ce735d9e16ae158f48602723a9a25f936f1396e77dc136",
+            "rtl/video/pega1a_font_cache.sv": "9137e21262c3eb652ecd74520305a89c2e01d5436f8e061e068f4493912ccb61",
+            "rtl/video/pega1a_font_shadow.sv": "4fbaf8f978ce1ad5c911a3c16a93ed6dafe4e3c71dfb1207c3f6f16548604233",
+            "rtl/video/pega1a_frontend.sv": "96cb770643050e2cfccebe4c15b3a026e55f942c606482f366ff3a5bcacb30a9",
+            "rtl/video/pega1a_iga.sv": "e237548bd0f64ca58820ad07c00ddf2df6448ab1f4dd492c94e5bb73e12344b3",
+            "rtl/video/pega1a_mapper.sv": "729c7c0a6f0a59100ff353adbc6ea7edd01156964e8d5bc68c632000995342ed",
+            "rtl/video/pega1a_planar.sv": "90005ef42944684f623fd950b65fa1d6025d6d255d5fedffe3c318070e6cde17",
+            "rtl/video/pega1a_registers.sv": "007f0cafebfa999aff22ec028e8fa5e6871500ded5b4c112843568923c8ea0fd",
+            "rtl/video/pega1a_renderer.sv": "dc57e072f91907ef0329815cf869ad7366a3de3dcc6fb1b30ea83e2e07434595",
+            "rtl/video/pega1a_timing.sv": "8c473fc2d7a2d37a92e143980af067b5a7d6032647f9e6c55670d2711d25eb72",
+            "sim/pega1a_native_test.cpp": "a10b99ee0d079f06a605b4a54236bf9d356840f05d3dbe1da0024a6f6f13a207",
+            "component.json": "175ecd30bcc11bcc726708a19316fd8c1869757687df925e5182363cba5924d4",
+            "ORIGIN.json": "651a1d4e6c5843078be503ae78f754e6f6ebfd6c2d57d144a6b968a452e1c2a4",
+            "tools/run_tests.py": "26b746cc2a06019fae62e77e59b9512240247daf5e509c17cbf7c99961fc03e7"
+          },
+          "result_sha256": "57a1e78546130ee4b413c7965debafe4f91fc2180707cd83bb03aaf9fe968ad8"
+        },
+        {
+          "suite": "video-cache",
+          "parameters": {
+            "FONT_CACHE": 1
+          },
+          "negative": null,
+          "passed": true,
+          "observation": {
+            "schema": "pega1a-native-test-v1",
+            "checks": 7812741,
+            "pixels": 3222560,
+            "passed": true,
+            "physical_hardware_validated": false
+          },
+          "source_sha256": {
+            "rtl/video/pega1a_cells.sv": "cba983f61317d748349d2c81a492dbcbbe5510f33fbae92ed5fa6455d9097fbf",
+            "rtl/video/pega1a_device.sv": "aa9919520099b83a41ce735d9e16ae158f48602723a9a25f936f1396e77dc136",
+            "rtl/video/pega1a_font_cache.sv": "9137e21262c3eb652ecd74520305a89c2e01d5436f8e061e068f4493912ccb61",
+            "rtl/video/pega1a_font_shadow.sv": "4fbaf8f978ce1ad5c911a3c16a93ed6dafe4e3c71dfb1207c3f6f16548604233",
+            "rtl/video/pega1a_frontend.sv": "96cb770643050e2cfccebe4c15b3a026e55f942c606482f366ff3a5bcacb30a9",
+            "rtl/video/pega1a_iga.sv": "e237548bd0f64ca58820ad07c00ddf2df6448ab1f4dd492c94e5bb73e12344b3",
+            "rtl/video/pega1a_mapper.sv": "729c7c0a6f0a59100ff353adbc6ea7edd01156964e8d5bc68c632000995342ed",
+            "rtl/video/pega1a_planar.sv": "90005ef42944684f623fd950b65fa1d6025d6d255d5fedffe3c318070e6cde17",
+            "rtl/video/pega1a_registers.sv": "007f0cafebfa999aff22ec028e8fa5e6871500ded5b4c112843568923c8ea0fd",
+            "rtl/video/pega1a_renderer.sv": "dc57e072f91907ef0329815cf869ad7366a3de3dcc6fb1b30ea83e2e07434595",
+            "rtl/video/pega1a_timing.sv": "8c473fc2d7a2d37a92e143980af067b5a7d6032647f9e6c55670d2711d25eb72",
+            "sim/pega1a_native_test.cpp": "a10b99ee0d079f06a605b4a54236bf9d356840f05d3dbe1da0024a6f6f13a207",
+            "component.json": "175ecd30bcc11bcc726708a19316fd8c1869757687df925e5182363cba5924d4",
+            "ORIGIN.json": "651a1d4e6c5843078be503ae78f754e6f6ebfd6c2d57d144a6b968a452e1c2a4",
+            "tools/run_tests.py": "26b746cc2a06019fae62e77e59b9512240247daf5e509c17cbf7c99961fc03e7"
+          },
+          "result_sha256": "aeaba3ddbdf43282bd05d070dce79ff560124c4cf46979625231bc53115b2127"
+        }
+      ]
+    },
+    {
+      "schema": "palimbit-component-tests-v1",
+      "component": "palimPEGA1A",
+      "verilator_version": "Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260702",
+      "passed": true,
+      "physical_hardware_validated": false,
+      "firmware_used": false,
+      "tests": [
+        {
+          "suite": "frontend",
+          "parameters": {},
+          "negative": "mode1-mask",
+          "passed": true,
+          "observation": null,
+          "source_sha256": {
+            "rtl/video/pega1a_cells.sv": "cba983f61317d748349d2c81a492dbcbbe5510f33fbae92ed5fa6455d9097fbf",
+            "rtl/video/pega1a_device.sv": "aa9919520099b83a41ce735d9e16ae158f48602723a9a25f936f1396e77dc136",
+            "rtl/video/pega1a_font_cache.sv": "9137e21262c3eb652ecd74520305a89c2e01d5436f8e061e068f4493912ccb61",
+            "rtl/video/pega1a_font_shadow.sv": "4fbaf8f978ce1ad5c911a3c16a93ed6dafe4e3c71dfb1207c3f6f16548604233",
+            "rtl/video/pega1a_frontend.sv": "96cb770643050e2cfccebe4c15b3a026e55f942c606482f366ff3a5bcacb30a9",
+            "rtl/video/pega1a_iga.sv": "e237548bd0f64ca58820ad07c00ddf2df6448ab1f4dd492c94e5bb73e12344b3",
+            "rtl/video/pega1a_mapper.sv": "729c7c0a6f0a59100ff353adbc6ea7edd01156964e8d5bc68c632000995342ed",
+            "rtl/video/pega1a_planar.sv": "90005ef42944684f623fd950b65fa1d6025d6d255d5fedffe3c318070e6cde17",
+            "rtl/video/pega1a_registers.sv": "007f0cafebfa999aff22ec028e8fa5e6871500ded5b4c112843568923c8ea0fd",
+            "rtl/video/pega1a_renderer.sv": "dc57e072f91907ef0329815cf869ad7366a3de3dcc6fb1b30ea83e2e07434595",
+            "rtl/video/pega1a_timing.sv": "8c473fc2d7a2d37a92e143980af067b5a7d6032647f9e6c55670d2711d25eb72",
+            "sim/pega1a_test.cpp": "248da58de8e6aed8fe2acb67450f9baf75c9f0243ac5efd91491b7b4899d0e94",
+            "component.json": "175ecd30bcc11bcc726708a19316fd8c1869757687df925e5182363cba5924d4",
+            "ORIGIN.json": "651a1d4e6c5843078be503ae78f754e6f6ebfd6c2d57d144a6b968a452e1c2a4",
+            "tools/run_tests.py": "26b746cc2a06019fae62e77e59b9512240247daf5e509c17cbf7c99961fc03e7"
+          },
+          "result_sha256": "a4abe1a3a3b35165ee3ba5bcd9612d84ce0d3e78b9a1a65c777682d70207bfff"
+        }
+      ]
+    },
+    {
+      "schema": "palimbit-component-tests-v1",
+      "component": "palimPEGA1A",
+      "verilator_version": "Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260702",
+      "passed": true,
+      "physical_hardware_validated": false,
+      "firmware_used": false,
+      "tests": [
+        {
+          "suite": "font-cache",
+          "parameters": {},
+          "negative": "font-lane",
+          "passed": true,
+          "observation": null,
+          "source_sha256": {
+            "rtl/video/pega1a_cells.sv": "cba983f61317d748349d2c81a492dbcbbe5510f33fbae92ed5fa6455d9097fbf",
+            "rtl/video/pega1a_device.sv": "aa9919520099b83a41ce735d9e16ae158f48602723a9a25f936f1396e77dc136",
+            "rtl/video/pega1a_font_cache.sv": "9137e21262c3eb652ecd74520305a89c2e01d5436f8e061e068f4493912ccb61",
+            "rtl/video/pega1a_font_shadow.sv": "4fbaf8f978ce1ad5c911a3c16a93ed6dafe4e3c71dfb1207c3f6f16548604233",
+            "rtl/video/pega1a_frontend.sv": "96cb770643050e2cfccebe4c15b3a026e55f942c606482f366ff3a5bcacb30a9",
+            "rtl/video/pega1a_iga.sv": "e237548bd0f64ca58820ad07c00ddf2df6448ab1f4dd492c94e5bb73e12344b3",
+            "rtl/video/pega1a_mapper.sv": "729c7c0a6f0a59100ff353adbc6ea7edd01156964e8d5bc68c632000995342ed",
+            "rtl/video/pega1a_planar.sv": "90005ef42944684f623fd950b65fa1d6025d6d255d5fedffe3c318070e6cde17",
+            "rtl/video/pega1a_registers.sv": "007f0cafebfa999aff22ec028e8fa5e6871500ded5b4c112843568923c8ea0fd",
+            "rtl/video/pega1a_renderer.sv": "dc57e072f91907ef0329815cf869ad7366a3de3dcc6fb1b30ea83e2e07434595",
+            "rtl/video/pega1a_timing.sv": "8c473fc2d7a2d37a92e143980af067b5a7d6032647f9e6c55670d2711d25eb72",
+            "sim/pega1a_font_cache_test.cpp": "75b71a0dc5f0aa96194c4eea874202cdc82c4cb087a6ce08a0c845de20e15e2c",
+            "component.json": "175ecd30bcc11bcc726708a19316fd8c1869757687df925e5182363cba5924d4",
+            "ORIGIN.json": "651a1d4e6c5843078be503ae78f754e6f6ebfd6c2d57d144a6b968a452e1c2a4",
+            "tools/run_tests.py": "26b746cc2a06019fae62e77e59b9512240247daf5e509c17cbf7c99961fc03e7"
+          },
+          "result_sha256": "fdac89b66d468d0a7b6139c98f5598d5b349d5427af1a4177e2c1c9bad014769"
+        }
+      ]
+    }
+  ],
+  "preparation_failures": "Two retained Windows launcher attempts failed compilation before tests: PATH lacked MSYS sh, then VERILATOR_ROOT backslashes were interpreted by sh. Launcher fixed; complete positive/negative suites below run from fresh snapshots. Earlier logs remain private, not hidden as passing tests."
+}

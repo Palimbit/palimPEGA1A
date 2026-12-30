@@ -1,0 +1,134 @@
+{
+  "schema": "palimbit-fpga-component-v1",
+  "name": "palimPEGA1A",
+  "license": "GPL-3.0-or-later",
+  "rtl": {
+    "native": [
+      "rtl/palim_pega1a_cells.sv",
+      "rtl/palim_pega1a_device.sv",
+      "rtl/palim_pega1a_font_cache.sv",
+      "rtl/palim_pega1a_font_shadow.sv",
+      "rtl/palim_pega1a_iga.sv",
+      "rtl/palim_pega1a_mapper.sv",
+      "rtl/palim_pega1a_planar.sv",
+      "rtl/palim_pega1a_registers.sv",
+      "rtl/palim_pega1a_renderer.sv",
+      "rtl/palim_pega1a_timing.sv"
+    ],
+    "all": [
+      "rtl/palim_pega1a_cells.sv",
+      "rtl/palim_pega1a_device.sv",
+      "rtl/palim_pega1a_font_cache.sv",
+      "rtl/palim_pega1a_font_shadow.sv",
+      "rtl/palim_pega1a_frontend.sv",
+      "rtl/palim_pega1a_iga.sv",
+      "rtl/palim_pega1a_mapper.sv",
+      "rtl/palim_pega1a_planar.sv",
+      "rtl/palim_pega1a_registers.sv",
+      "rtl/palim_pega1a_renderer.sv",
+      "rtl/palim_pega1a_timing.sv"
+    ]
+  },
+  "tests": {
+    "frontend": {
+      "top": "palim_pega1a_frontend",
+      "cpp": "sim/palim_pega1a_test.cpp",
+      "parameters": {}
+    },
+    "registers": {
+      "top": "palim_pega1a_registers",
+      "cpp": "sim/palim_pega1a_register_contract_test.cpp",
+      "parameters": {}
+    },
+    "cells": {
+      "top": "palim_pega1a_cells",
+      "cpp": "sim/palim_pega1a_cells_test.cpp",
+      "parameters": {}
+    },
+    "font-shadow": {
+      "top": "palim_pega1a_font_shadow",
+      "cpp": "sim/palim_pega1a_font_shadow_test.cpp",
+      "parameters": {}
+    },
+    "font-cache": {
+      "top": "palim_pega1a_font_cache",
+      "cpp": "sim/palim_pega1a_font_cache_test.cpp",
+      "parameters": {}
+    },
+    "text": {
+      "top": "palim_pega1a_renderer",
+      "cpp": "sim/palim_pega1a_text_test.cpp",
+      "parameters": {}
+    },
+    "video": {
+      "top": "palim_pega1a_iga",
+      "cpp": "sim/palim_pega1a_native_test.cpp",
+      "parameters": {}
+    },
+    "video-cache": {
+      "top": "palim_pega1a_iga",
+      "cpp": "sim/palim_pega1a_native_test.cpp",
+      "parameters": {
+        "FONT_CACHE": 1
+      }
+    }
+  },
+  "negative_controls": {
+    "mode1-mask": {
+      "suite": "frontend",
+      "path": "rtl/palim_pega1a_planar.sv",
+      "old": "if(write_mode==1) write_value[n*8 +: 8]=plane_latch;",
+      "new": "if(write_mode==1) write_value[n*8 +: 8]=plane_latch & bit_mask;",
+      "expected": "mode1 copies last read, ignoring CPU/rotate/ALU/bitmask"
+    },
+    "font-lane": {
+      "suite": "font-cache",
+      "path": "rtl/palim_pega1a_font_cache.sv",
+      "old": "lanes[1] ? written[15:8]:q0[15:8]",
+      "new": "written[15:8]",
+      "expected": "font cache coherent data/maps/planes"
+    },
+    "CGA-graphics-select": {
+      "suite": "video-cache",
+      "path": "rtl/palim_pega1a_device.sv",
+      "old": "        .text_page(misc_output[5]),.text_mode(extended_mode[6] ? (misc_output[0] ? !color_mode[1]:!(mono_mode[1] && hercules_control[0])):!attribute_regs[128]),",
+      "new": "        .text_page(misc_output[5]),.text_mode(misc_output[0] ? !color_mode[1]:!(mono_mode[1] && hercules_control[0])),",
+      "expected": "BIOS CGA graphics must not select text page"
+    },
+    "CGA-page": {
+      "suite": "video-cache",
+      "path": "rtl/palim_pega1a_mapper.sv",
+      "old": "if(text_mode && chain && !sequential)plane_offset[15]=text_page;",
+      "new": "if(chain && !sequential)plane_offset[15]=text_page;",
+      "expected": "BIOS CGA graphics must not select text page"
+    },
+    "CGA-byte-row": {
+      "suite": "video-cache",
+      "path": "rtl/palim_pega1a_renderer.sv",
+      "old": "if(crtc[190])legacy_word[13]=fetch_ra[0];",
+      "new": "if(1'b0)legacy_word[13]=fetch_ra[0];",
+      "expected": "BIOS CGA640 byte bank pixel"
+    },
+    "last-column": {
+      "suite": "text",
+      "path": "rtl/palim_pega1a_renderer.sv",
+      "old": "fetch_count<=columns[8] ? 9'd256:columns;",
+      "new": "fetch_count<=columns[8] ? 9'd255:columns;",
+      "expected": "text row prefetch watchdog"
+    },
+    "panning": {
+      "suite": "text",
+      "path": "rtl/palim_pega1a_renderer.sv",
+      "old": "!nine_dots ? attr[155:152]:attr[155] ? 4'd0:{1'b0,attr[154:152]}+4'd1;",
+      "new": "attr[155:152];",
+      "expected": "line-compare scan address contract"
+    },
+    "cursor-wrap": {
+      "suite": "text",
+      "path": "rtl/palim_pega1a_renderer.sv",
+      "old": "            (pixel_word[31:27]>=crtc[84:80] && (pixel_word[31:27]<=crtc[92:88] || (!special && crtc[92:88]==0 && crtc[84:80]!=0))) && !crtc[85] && !blink[3];",
+      "new": "            {7'b0,pixel_word[31:27]}>={7'b0,crtc[84:80]} && {7'b0,pixel_word[31:27]}<={7'b0,crtc[92:88]} && !crtc[85] && !blink[3];",
+      "expected": "EGA cursor end-zero wrapping"
+    }
+  }
+}

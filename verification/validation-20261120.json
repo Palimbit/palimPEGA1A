@@ -1,0 +1,28 @@
+{
+  "schema": "palimbit-component-validation-v1",
+  "date": "2026-11-20",
+  "scope": "After the rename to palim_pega1a_* and the GPL-3.0-or-later headers; no logic change.",
+  "verilator_version": "Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260702",
+  "passed": true,
+  "suites": {
+    "frontend": true,
+    "registers": true,
+    "cells": true,
+    "font-shadow": true,
+    "font-cache": true,
+    "text": true,
+    "video": true,
+    "video-cache": true
+  },
+  "negative_controls_detected": {
+    "mode1-mask": true,
+    "font-lane": true,
+    "CGA-graphics-select": true,
+    "CGA-page": true,
+    "CGA-byte-row": true,
+    "cursor-wrap": true
+  },
+  "lint": "Verilator -Wall reports 46 style warnings on the full controller (unused signals, width expansion, empty pins); not yet cleaned.",
+  "physical_hardware_validated": false,
+  "firmware_used": false
+}

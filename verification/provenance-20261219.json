@@ -1,0 +1,47 @@
+{
+  "schema": "palimbit-provenance-statement-v1",
+  "date": "2026-12-19",
+  "summary": "Provenance statement rewritten: the model is written from the IBM EGA, Amstrad PC1640 and Paradise documents; MAME was consulted as a software reference for three points, with no code copied, and those points were checked against the documents. Documentation only; no RTL, test or tool change.",
+  "mame_consultation": {
+    "reference": "MAME commit 4edb90120a5ec0804a17d6f19ccc588e76b54a06",
+    "code_copied": false,
+    "points": [
+      {
+        "point": "Set/Reset disabled in write mode 0 passes the rotated CPU data",
+        "rtl": "rtl/palim_pega1a_planar.sv:47-48",
+        "status": "confirmed by IBM EGA technical reference pp. 47 and 50; contradicted by Amstrad PC1640 TR 1.11.3.19 and 1.11.3.20"
+      },
+      {
+        "point": "Colour Don't Care bit set to 1 makes the plane take part in the compare",
+        "rtl": "rtl/palim_pega1a_planar.sv:63-64",
+        "status": "not confirmed; IBM EGA p. 53 and Amstrad PC1640 TR 1.11.3.26 describe the opposite polarity; the IBM BIOS parameter table (p. 65) is consistent only with the implemented polarity, by inference"
+      },
+      {
+        "point": "CRTC timing lock covers indices 00h-07h",
+        "rtl": "rtl/palim_pega1a_registers.sv:140",
+        "status": "not confirmed; Amstrad PC1640 TR 1.11.3.1 does not list the registers; the IBM EGA has no such lock"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "docs/pega1a-first-stage.md",
+      "before_sha256": "01facac91b2281ea8970761f543c960ffc14325cbdd6b5507ba30176621a2949",
+      "after_sha256": "53497f997232594879ee611b06496005f608ebc4ffe1a7befa0200e0ec3a7c64",
+      "change": "Translated to English; the MAME note and the stale MIT wording replaced by a sources-and-provenance section with the verification table. The Spanish original remains in the Git history."
+    },
+    {
+      "path": "NOTICE.md",
+      "before_sha256": "dd67b8653433ff560c9c28d9ef05edf65f5f07fb44ea9b98ab43ef0d91efc502",
+      "after_sha256": "14da7087d2d264731a6782a6afac63bfcd2cf755b4b821d1dbe6288e53a8a8af",
+      "change": "Sources section added; the MAME consultation stated."
+    },
+    {
+      "path": "docs/pc1640-cga-cursor.md",
+      "before_sha256": "78f1110f25d3ff1931f1002a249464eea4ab937974cf8eaeba73e0b4c86292e9",
+      "after_sha256": "5e0d9ad04011fed87fbfe4b991e4f09ddc0480fb0e68fed9e5f85612a1ae2ba8",
+      "change": "Stale reference to MIT notices removed."
+    }
+  ],
+  "physical_hardware_validated": false
+}

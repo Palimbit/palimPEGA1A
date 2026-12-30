@@ -1,0 +1,10 @@
+rtl/palim_pega1a_cells.sv
+rtl/palim_pega1a_device.sv
+rtl/palim_pega1a_font_cache.sv
+rtl/palim_pega1a_font_shadow.sv
+rtl/palim_pega1a_iga.sv
+rtl/palim_pega1a_mapper.sv
+rtl/palim_pega1a_planar.sv
+rtl/palim_pega1a_registers.sv
+rtl/palim_pega1a_renderer.sv
+rtl/palim_pega1a_timing.sv
